@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+myenv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs / output
+*.log
+results/
+figures/
+
+# Note: module1/data/scimago.csv is intentionally NOT ignored.
+# Download it with: python scripts/download_scimago.py
+# Then commit it. It's ~4MB and changes annually.
